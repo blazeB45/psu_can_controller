@@ -76,4 +76,4 @@ This supply delivers real power at 48 V. Put an ideal diode or MOSFET on the PSU
 
 ## License
 
-Choose a license (for example MIT) before publishing.
+MIT, see the LICENSE file.
